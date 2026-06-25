@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f6f8;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  padding: 20px;
+  border-radius: 12px;
+  color: white;
+  text-align: center;
+}
+
+.income {
+  background: #16a34a;
+}
+
+.expense {
+  background: #dc2626;
+}
+
+.balance {
+  background: #2563eb;
+}
+
+.card p {
+  font-size: 1.5rem;
+  margin-top: 10px;
+}
+
+.form {
+  margin: 30px 0;
+  display: grid;
+  gap: 12px;
+}
+
+.form input,
+.form select,
+.form button {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.form button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.form button:hover {
+  background: #1d4ed8;
+}
+
+.transactions {
+  margin-top: 20px;
+}
+
+.transaction {
+  background: white;
+  padding: 15px;
+  margin-top: 10px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.transaction.income {
+  border-left: 5px solid green;
+}
+
+.transaction.expense {
+  border-left: 5px solid red;
+}
+
+.transaction button {
+  background: red;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .transaction {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
