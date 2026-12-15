@@ -1,19 +1,44 @@
-live link: https://budget-app-3zz5.onrender.com
+[🌐Visit by Click here] (https://budget-app-3zz5.onrender.com)
+
+# 💰 Budget Tracker App
+
+A simple and interactive **Budget Tracker Application** built using React.js. This application helps users manage their finances by tracking income, expenses, and remaining balance in one place.
+
+## ✨ Features
+
+- 💵 Add income and expenses.
+- 📊 View total income.
+- 💸 Track total expenses.
+- 🧮 Automatically calculate the remaining balance.
+- 📝 View a list of transactions.
+- 🗑️ Delete transactions.
+- 🎨 Clean and user-friendly interface.
+- 📱 Responsive design.
+
+## 🛠️ Technologies Used
+
+- ⚛️ React.js
+- 🟨 JavaScript
+- 🎨 CSS3
+- 🌐 HTML5
+- ⚡ Vite
 
 
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## 💡 How to Use
 
-Currently, two official plugins are available:
+1. Enter the transaction details.
+2. Select whether it is income or an expense.
+3. Enter the amount.
+4. Add the transaction.
+5. View your updated income, expenses, and balance.
+6. Delete a transaction when required.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 👩‍💻 Author
 
-## React Compiler
+**Krishnapriya A R**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the Oxlint configuration
+⭐ If you find this project useful, don't forget to give it a star on GitHub!
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
